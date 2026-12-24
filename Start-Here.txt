@@ -1,0 +1,83 @@
+CutLink Studio 2.2   /   Windows x64 to Chromebook
+
+CutLink-Studio-2.2.exe is portable. It includes the local server and both
+interfaces. The window uses Microsoft Edge or Chrome already on Windows.
+You do not need the old launcher, Chrome Remote Desktop or a Google login.
+DaVinci Resolve must be installed on the PC.
+
+UPDATING FROM AN EARLIER VERSION
+
+Close the previous app first. Run the new executable and use the address
+it displays. Reload the Chromebook page if you left the old tab open.
+
+FIRST CONNECTION
+
+1. Use your own trusted home Wi-Fi or Ethernet network. Keep both devices
+   on the same local subnet. Run CutLink-Studio-2.2.exe on your Windows PC.
+   If Windows Firewall asks for network access, allow only your trusted
+   private network. Leave the firewall on. The file is unsigned.
+2. Choose Open Resolve. If you installed it in a custom location, open it
+   yourself. Keep it visible at any size.
+3. Leave mouse and keyboard control checked for editing or uncheck it
+   for viewing only. Click Share screen. In the Window tab, select the main
+   DaVinci Resolve window. You can move and resize it during the session.
+   To include separate menus and dialogs, select Entire Screen and choose
+   the monitor containing Resolve. Keep Resolve on that screen. Everything
+   on it will be visible. Enable audio in the picker if available.
+4. Click Copy link in the Windows app. It copies the private link to
+   your PC clipboard. Transfer it privately to your Chromebook. Anyone
+   on the same local network with this link can use the selected access.
+5. Open the complete link in Chrome on your Chromebook within five
+   minutes. Include everything after the #. The link connects once,
+   with no code entry or additional approval on Windows. Keep CutLink
+   running and bring Resolve to the front on your PC.
+6. On the Chromebook, click inside the picture to control Resolve. Use
+   Sound off to enable audio if shared. The toolbar sends standard Resolve
+   shortcuts. Custom keyboard mappings may behave differently. Browser
+   shortcuts and some system keys stay local. Use Fit for the whole image
+   or 1:1 and the scrollbars for finer detail.
+
+WHEN FINISHED
+
+Save your project, then click Disconnect on the Chromebook or Stop sharing
+on the PC. To reconnect, start a new share and copy its new link. A
+bookmark or a refresh cannot reuse a link. Closing the CutLink window
+stops capture. The local server exits within about 40 seconds. CutLink
+requests up to four hours without idle sleep during sharing. It does not
+prevent manual sleep, shutdown, display lock or lid closure.
+
+IF YOU CANNOT CONNECT
+
+* Use the address in the current PC window. Type http:// at the start.
+  Keep the PC awake and unlocked. Use Edge or Chrome on Windows 10/11 x64.
+* Do not use guest Wi-Fi, a public hotspot, or a managed network that
+  isolates devices. Never forward this app's ports through your router.
+* If the browser page opens but the stream fails, check local network
+  permission, Wi-Fi isolation and whether your device permits WebRTC.
+  After changing networks, close and reopen the app on the PC.
+* If you see video but cannot control it, check that input was enabled
+  and click Resolve on the PC. Run both apps as a normal user. Moving
+  outside the frontmost Resolve process pauses input. Other programs and
+  some system dialogs require action on the PC.
+* For window sharing choose the main Resolve window, not a floating panel.
+  If your pointer is offset, share the whole screen that contains Resolve.
+  A browser tab is view only. A window may stop updating if minimized.
+* If you see a repeating screen, bring Resolve to the front on the PC.
+  If playback lags, try a wired PC connection and Resolve proxies.
+
+PRIVACY AND SCOPE
+
+The connection page and private link exchange use local HTTP. WebRTC carries
+the media and control channel between the browsers. Use only on trusted
+private networks with your own devices. This app does not provide access
+over the internet or unattended access. No account, remote desktop host,
+additional browser extension or router setup is required.
+
+The application has been cross-compiled for Windows. Browser UI and local
+WebRTC tests were separate. A real PC-to-Chromebook session with Resolve
+has not been verified. Test on a copy of a project before relying on it.
+
+The optional Source folder contains the program code. With Go 1.26 on
+Windows x64, open a terminal in Source and run the following command.
+
+go build -buildvcs=false -trimpath -ldflags="-s -w -H=windowsgui" -o CutLink-Studio-2.2.exe .
