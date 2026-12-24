@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CutLink • Remote editor</title><link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css">
+<script defer src="/common.js"></script><script defer src="/app.js"></script></head>
+<body><main id="pair">
+<header><div class="brand"><img src="/mark.svg" alt="">CutLink</div><span class="tag">CHROMEBOOK &nbsp; 2.2</span></header>
+<section class="join">
+<div class="eyebrow">REMOTE EDITOR</div><h1 id="headline">Connect to Resolve</h1>
+<p id="description">Use the full private link from the Windows app.</p>
+
+<button class="mint" id="connect" hidden>Connect</button>
+</section><div id="msg" role="status"></div>
+<footer>Use the same trusted network as your PC. Each private link works once.</footer></main>
+<div id="workspace" hidden>
+<nav><div class="brand"><img src="/mark.svg" alt="">CutLink</div><span id="state" role="status">Connecting…</span>
+<div class="buttons"><button id="audio">Sound off</button><button id="fit">1:1</button><button id="full">Full screen</button><button id="leave" class="red">Disconnect</button></div></nav>
+<div id="stage" tabindex="0" aria-label="Remote screen"><video id="video" muted autoplay playsinline disablepictureinpicture></video></div>
+<div class="deck"><span id="stats"></span><div class="buttons" id="tools">
+<button data-key="KeyI">In</button><button data-key="KeyO">Out</button>
+<button data-key="ArrowLeft">◀ Frame</button><button data-key="Space" class="mint">Play / pause</button><button data-key="ArrowRight">Frame ▶</button>
+<button data-key="ControlLeft KeyB">Split</button><button data-key="ControlLeft KeyZ">Undo</button><button data-key="ControlLeft KeyS">Save</button>
+</div></div></div>
+</body></html>
